@@ -1,0 +1,23 @@
+# Environments
+venv/
+env/
+.env
+
+# Cache and logs
+__pycache__/
+*.pyc
+*.log
+unsloth_compiled_cache/
+backend/unsloth_compiled_cache/
+training_error.log
+
+# Model and Data outputs
+math_model_outputs/
+my-math-model/
+backend/math_dataset_prepared/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+backend/prepare_math_data.py
+backend/start_training.py
